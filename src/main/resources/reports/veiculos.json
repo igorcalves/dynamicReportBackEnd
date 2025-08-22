@@ -1,0 +1,17 @@
+{
+  "name": "Veiculos",
+  "queryFile": "veiculos.sql",
+  "params": [
+    { "name": "Nome", "type": "number", "label": "Nome" }
+  ],
+  "output": {
+    "type": "table",
+    "columns": [
+      { "name": "placa", "label": "Placa", "type": "string" },
+      { "name": "cor", "label": "Cor", "type": "string" },
+      { "name": "velocidade", "label": "velocidade", "type": "number" },
+      { "name": "peso", "label": "Peso", "type": "number" },
+      { "name": "data_hora", "label": "Data", "type": "number" }
+    ]
+  }
+}

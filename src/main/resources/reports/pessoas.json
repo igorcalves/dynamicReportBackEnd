@@ -1,0 +1,12 @@
+{
+  "name": "Relatório de Pessoas",
+  "queryFile": "pessoas.sql",
+  "output": {
+    "type": "table",
+    "columns": [
+      { "name": "nome", "label": "Nome", "type": "string" },
+      { "name": "idade", "label": "Idade", "type": "number" },
+      { "name": "endereco", "label": "Endereço", "type": "string" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Pessoas por Idade",
+  "queryFile": "pessoas_por_idade.sql",
+  "params": [
+    { "name": "idade", "type": "number", "label": "Idade" }
+  ],
+  "output": {
+    "type": "table",
+    "columns": [
+      { "name": "nome", "label": "Nome", "type": "string" },
+      { "name": "idade", "label": "Idade", "type": "number" },
+      { "name": "endereco", "label": "Endereço", "type": "string" }
+    ]
+  }
+}

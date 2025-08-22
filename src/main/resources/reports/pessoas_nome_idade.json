@@ -1,0 +1,14 @@
+{
+  "name": "Nome e Idade",
+  "queryFile": "pessoas_nome_idade.sql",
+  "params": [
+    { "name": "nome", "label": "Nome", "type": "text" },
+    { "name": "idade", "label": "Idade mínima", "type": "number" }
+  ],
+  "output": {
+    "type": "table",
+    "columns": [
+      { "name": "nome", "label": "Nome", "type": "string" }
+    ]
+  }
+}
